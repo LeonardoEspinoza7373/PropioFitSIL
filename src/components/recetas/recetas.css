@@ -1,0 +1,138 @@
+.recetas-page {
+  padding: 40px;
+  background: #f9fafb;
+}
+
+.recetas-page.dark {
+  background: #121212;
+  color: #eee;
+}
+
+.recetas-title {
+  font-size: 28px;
+  color: #ff7a00;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.recetas-row {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+}
+
+.receta-card {
+  min-width: 260px;
+  background: white;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.recetas-page.dark .receta-card {
+  background: #1f1f1f;
+}
+
+.receta-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.receta-card h4 {
+  margin: 10px 0 5px;
+}
+
+.receta-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #ff7a00, #ff9a3c);
+  color: white;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  max-width: 420px;
+  width: 90%;
+  border-radius: 20px;
+  overflow: hidden;
+  animation: slideUp 0.3s ease;
+}
+
+.recetas-page.dark .modal-content {
+  background: #1e1e1e;
+}
+
+.modal-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.modal-content h3 {
+  padding: 15px;
+  color: #ff7a00;
+}
+
+.modal-content strong {
+  padding: 0 15px;
+  display: block;
+}
+
+.modal-content ul,
+.modal-content ol {
+  padding: 0 30px 10px;
+}
+
+.btn.close {
+  margin: 15px;
+  width: calc(100% - 30px);
+}
+
+/* ANIMACIÓN */
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .recetas-page {
+    padding: 20px;
+  }
+
+  .receta-card {
+    min-width: 220px;
+  }
+}
